@@ -1,67 +1,66 @@
 # Siemens Industrial Automation
 
-> 🏭 Projects, documentation, and implementation completed during the **Siemens Centre of Excellence Industrial Automation Internship**.
+> Projects, practical work, technical documentation, and learning outcomes from my **Siemens Centre of Excellence Industrial Automation Internship**.
 
----
+## Overview
 
-## 📖 Overview
+This repository documents my hands-on learning and implementation work in industrial automation, including PLC programming, HMI development, conveyor automation, sorting mechanisms, and system testing.
 
-This repository contains the projects, technical documentation, implementation details, reports, and learning outcomes from my **Siemens Centre of Excellence (CoE)** internship focused on Industrial Automation.
+## Technologies & Tools
 
-The internship provided hands-on experience with PLC programming, HMI development, industrial communication, automation systems, and mechatronics.
-
----
-
-## 🎯 Objectives
-
-- PLC Programming
-- HMI Development
-- Industrial Automation
-- Mechatronics Systems
-- Industrial Communication
-- Automation System Integration
-
----
-
-## 🛠️ Technologies
-
-- Siemens TIA Portal
 - Siemens S7-1200 PLC
+- TIA Portal
 - WinCC HMI
-- Industrial Automation
 - Ladder Logic (LAD)
 - Function Block Diagram (FBD)
-- Industrial Networking
+- Industrial automation and mechatronics
 
----
+## Repository Structure
 
-## 📂 Repository Structure
+```text
+siemens-industrial-automation/
+│
+├── Images/
+│   ├── 01-Internship-Environment/
+│   ├── 02-PLC-Hardware/
+│   ├── 03-TIA-Portal-Programming/
+│   ├── 04-HMI-Development/
+│   ├── 05-Conveyor-System/
+│   ├── 06-Sorting-Mechanism/
+│   └── 07-Testing-and-Implementation/
+│
+├── Documentation/
+├── PLC-Programs/
+├── HMI-Projects/
+├── Videos/
+├── Reports/
+└── Certificate/
+```
 
-- 📁 Documentation
-- 📁 PLC Programs
-- 📁 HMI Projects
-- 📁 Images
-- 📁 Videos
-- 📁 Reports
-- 📁 Certificate
+## Photo Gallery
 
----
+Upload your photographs into the matching folders under `Images/`.
 
-## 🚀 Project Highlights
+| Folder | What to upload |
+|---|---|
+| `01-Internship-Environment` | Lab, training sessions, and internship environment |
+| `02-PLC-Hardware` | PLC, modules, wiring, control panels, and hardware setup |
+| `03-TIA-Portal-Programming` | TIA Portal screenshots and PLC logic |
+| `04-HMI-Development` | HMI screens, WinCC interfaces, and operator panels |
+| `05-Conveyor-System` | Conveyor setup and operation |
+| `06-Sorting-Mechanism` | Sorting system, sensors, actuators, and material handling |
+| `07-Testing-and-Implementation` | Testing, debugging, demonstrations, and completed setup |
 
-- PLC Programming
-- HMI Interface Development
-- Conveyor Automation
-- Sorting Machine Automation
-- Industrial Control Systems
-- System Integration
+## Project Areas
 
----
+- PLC programming and industrial control
+- HMI interface development
+- Conveyor automation
+- Sorting mechanism automation
+- Hardware integration and system testing
 
-## 👨‍💻 Author
+## Author
 
-**Vinod S Shanbogue**
-
-Electronics & Communication Engineering Student
-
-GitHub: https://github.com/vinodbuilds
+**Vinod S Shanbogue**  
+Electronics & Communication Engineering  
+GitHub: [@vinodbuilds](https://github.com/vinodbuilds)
